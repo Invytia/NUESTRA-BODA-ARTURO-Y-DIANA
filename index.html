@@ -610,7 +610,7 @@ h2:not(.dress-code-main),.names-container span.name,.save-date-date{
           </div>
         </div>
         <button type="button" onclick="sendRSVP()" class="btn-whatsapp" style="margin-top:25px"><i class="fa-brands fa-whatsapp" style="font-size:1.2rem"></i> CONFIRMAR VÍA WHATSAPP</button>
-        <p class="deadline-text">CONFIRMAR ANTES DEL 15 DE NOVIEMBRE</p>
+        <p class="deadline-text" id="deadlineText">CONFIRMAR ANTES DEL 15 DE NOVIEMBRE</p>
       </form>
     </div>
 
@@ -808,6 +808,7 @@ document.addEventListener("DOMContentLoaded",function(){
     guestInfo={id:null,inv:null,pases:total};
     document.getElementById('guestNameDisplay').textContent='Pase Especial';
     document.getElementById('rsvpAsistencia').closest('.form-group-ed').style.display='none';
+    document.getElementById('deadlineText').style.display='none'; // sin fecha límite en pases numerados
     setupCupo(total);
   }else if(guestId){
     document.getElementById('idNotFound').style.display='block';
